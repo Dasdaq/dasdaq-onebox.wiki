@@ -8,3 +8,8 @@ _8888和9876是EOS测试链的端口，5500是OneBox API&UI端口，3000为Dasda
 
 4. 使用浏览器访问 http://localhost:5500 ，即可启动测试链，进行上传合约、上传实例等操作
 
+# 启动EOS测试链
+打开https://localhost:5500，在首页检查EOS测试链状态，为PendingLaunch的状态时，您需要点击启动EOS。 
+等待近1分钟后，状态变为Launched即测试链已经启动，您可以访问http://localhost:8888的EOS Node API 
+
+#配置EOS启动参数
